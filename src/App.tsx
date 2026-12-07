@@ -8,7 +8,7 @@ const EMAIL = "mondayprince20@gmail.com";
 const PHONE = "+234 811 603 8228";
 const GITHUB = "https://github.com/Inansco";
 const LINKEDIN = "https://linkedin.com/in/monday-efada";
-const PORTRAIT = "https://avatars.githubusercontent.com/u/258245824?v=4";
+const PORTRAIT = "https://avatars.githubusercontent.com/u/258245824?v=4&size=512";
 
 const nav = [
   ["About", "#about"], ["Skills", "#skills"], ["Projects", "#projects"],
