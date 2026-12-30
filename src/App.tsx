@@ -29,24 +29,28 @@ const skills = [
 const projects = [
   {
     no: "01", title: "Nija-Pro", subtitle: "Task Marketplace MVP",
+    href: "https://github.com/Inansco/Nija-Pro",
     desc: "Backend MVP for a task marketplace with user registration, password hashing, bearer-token sessions, task creation, submission review and a demonstration rewards ledger.",
     tags: ["Python", "FastAPI", "SQLite"],
     note: "Prototype, not a live payment platform."
   },
   {
     no: "02", title: "Efada", subtitle: "Personal AI Assistant",
+    href: "https://github.com/Inansco/Efada",
     desc: "A personal assistant integrating the OpenAI Responses API, with conversational endpoints, request validation, error handling and automated tests.",
     tags: ["Python", "OpenAI API", "unittest"],
     note: "Automated tests use mocked API responses."
   },
   {
     no: "03", title: "Laundry Business API", subtitle: "Customer Accounts, Orders & Bookings",
+    href: "https://github.com/Inansco/web",
     desc: "A laundry business API with customer accounts, JWT authentication, laundry orders and service bookings.",
     tags: ["Python", "FastAPI", "SQLAlchemy", "JWT", "bcrypt"],
     note: "Ongoing improvements include access control, validation, documentation and tests."
   },
   {
     no: "04", title: "Ify's Kitchen / IFS Kitchen", subtitle: "Restaurant Website + Backend Foundation",
+    href: "https://github.com/Inansco/Ify-s-Kitchen",
     desc: "A restaurant website with a rule-based menu assistant and WhatsApp ordering flow. The repository also contains a separate FastAPI/PostgreSQL backend foundation.",
     tags: ["Python", "FastAPI", "PostgreSQL", "JavaScript", "HTML", "CSS"],
     note: "The customer website is not yet integrated with the API."
@@ -61,13 +65,13 @@ const projects = [
 ];
 
 const cvText = `Monday (Inalegwu) Efada
-Python Backend Developer | FastAPI | REST APIs | SQL | AI Application Development
+Software Development Intern | Python Backend Developer | FastAPI | REST APIs
 Otukpo, Nigeria
 Email: ${EMAIL} | Phone: ${PHONE}
 GitHub: ${GITHUB} | LinkedIn: ${LINKEDIN}
 
 SUMMARY
-Aspiring Python Backend Developer focused on building practical software, reliable APIs and AI-powered solutions. I learn by building, testing, debugging and improving working projects.
+Aspiring software and Python backend developer with hands-on experience building practical applications, REST APIs, authentication flows and database-backed features. I learn by building, testing, debugging and improving working projects.
 
 SELECTED PROJECTS
 Nija-Pro — Task Marketplace MVP
@@ -86,7 +90,7 @@ IdLang — English–Idoma Language Platform (Team Project)
 Contributed Idoma language data and translations for language preservation and digital learning.
 
 EXPERIENCE
-Fellow — Learn2Earn NG | Dec 2026–Present
+Fellow — Learn2Earn NG | Dec 2025–Present
 Building backend projects with Python and FastAPI, focusing on APIs, authentication and database workflows.
 
 EDUCATION
@@ -133,7 +137,7 @@ export default function App() {
     <div className="min-h-screen overflow-x-hidden">
       <header className="site-header">
         <div className="container nav-wrap">
-          <a className="brand" href="#top"><span className="brand-mark">M</span><span>Monday Efada <small>· Python Backend Developer</small></span></a>
+          <a className="brand" href="#top"><span className="brand-mark">M</span><span>Monday Efada <small>· Software Development</small></span></a>
           <nav className={menuOpen ? "nav-links open" : "nav-links"}>
             {nav.map(([label, href]) => <a key={href} href={href} onClick={() => setMenuOpen(false)}>{label}</a>)}
           </nav>
@@ -147,9 +151,9 @@ export default function App() {
           <div className="hero-grid" />
           <div className="container hero-layout">
             <div className="hero-copy">
-              <span className="eyebrow"><i /> Available for internship opportunities · Onsite, Remote & Hybrid</span>
+              <span className="eyebrow"><i /> Available for Software Development Internship · Onsite, Remote & Hybrid</span>
               <h1>Monday <span>(Inalegwu)</span><br /><strong>Efada</strong></h1>
-              <h2>Python Backend Developer <b>|</b> FastAPI <b>|</b> REST APIs <b>|</b> SQL</h2>
+              <h2>Software Development <b>|</b> Python <b>|</b> FastAPI <b>|</b> REST APIs</h2>
               <p className="lead">I build practical software, reliable APIs and AI-powered solutions. I learn by building, testing, debugging and improving working projects.</p>
               <p className="location"><MapPin size={17} /> Otukpo, Nigeria <span>·</span> Learn · Build · Test · Improve</p>
               <div className="hero-actions">
@@ -201,7 +205,7 @@ export default function App() {
             <h3>{project.title}</h3><p className="project-subtitle">{project.subtitle}</p><p className="project-desc">{project.desc}</p>
             <div className="tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
             <p className="project-note"><b>Project note:</b> {project.note}</p>
-            {project.href && <a className="project-link" href={project.href} target="_blank" rel="noreferrer">View team repository <ArrowUpRight size={16} /></a>}
+            {project.href && <a className="project-link" href={project.href} target="_blank" rel="noreferrer">View project repository <ArrowUpRight size={16} /></a>}
           </article>)}</div>
           <a className="github-banner" href={GITHUB} target="_blank" rel="noreferrer"><Github size={25} /><span><b>Explore my GitHub repositories</b><small>See the code and ongoing work behind these projects.</small></span><ArrowUpRight /></a>
         </section>
@@ -215,7 +219,7 @@ export default function App() {
 
         <section className="section container" id="cv">
           <div className="section-heading"><div><p className="section-kicker">CV</p><h2>My résumé</h2></div><button className="button button-light" onClick={downloadCV}><Download size={17} /> Download CV (.txt)</button></div>
-          <div className="cv-panel"><h3>Monday (Inalegwu) Efada</h3><p>Python Backend Developer · FastAPI · REST APIs · SQL · AI Application Development</p><div className="cv-contacts"><span><Mail size={15} /> {EMAIL}</span><span><Phone size={15} /> {PHONE}</span><span><MapPin size={15} /> Otukpo, Nigeria</span></div><p className="cv-summary">Aspiring Python Backend Developer focused on building practical software, reliable APIs and AI-powered solutions. See the selected projects above for examples of my work.</p><div className="cv-links"><a href={GITHUB} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14} /></a><a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={14} /></a></div></div>
+          <div className="cv-panel"><h3>Monday (Inalegwu) Efada</h3><p>Software Development Intern · Python Backend · FastAPI · REST APIs · SQL</p><div className="cv-contacts"><span><Mail size={15} /> {EMAIL}</span><span><Phone size={15} /> {PHONE}</span><span><MapPin size={15} /> Otukpo, Nigeria</span></div><p className="cv-summary">Aspiring Python Backend Developer focused on building practical software, reliable APIs and AI-powered solutions. See the selected projects above for examples of my work.</p><div className="cv-links"><a href={GITHUB} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14} /></a><a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={14} /></a></div></div>
         </section>
 
         <section className="section container" id="contact">
